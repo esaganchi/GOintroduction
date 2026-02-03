@@ -1,6 +1,7 @@
 # Binaries
 /bin/
 /dist/
+GOintroduction
 *.exe
 *.exe~
 *.dll

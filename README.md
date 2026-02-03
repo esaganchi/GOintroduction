@@ -1,14 +1,47 @@
-# myGOproject
+# GOintroduction
 
-Minimal Go project structure.
+Минималистичный Go проект для изучения основ языка программирования Go.
 
-## Run
+## Описание
+
+Это учебный проект, демонстрирующий базовую структуру Go-приложения. Проект выводит приветственное сообщение "Hello, Go!" при запуске.
+
+## Структура проекта
 
 ```
-go run ./cmd/myGOproject
+GOintroduction/
+├── cmd/
+│   └── GOintroduction/
+│       └── main.go          # Точка входа приложения
+├── internal/
+│   └── app/
+│       └── app.go           # Основная логика приложения
+├── go.mod                    # Модуль Go и зависимости
+└── README.md                # Документация проекта
 ```
 
-## Structure
+## Требования
 
-- `cmd/myGOproject` - application entry point
-- `internal/app` - application logic (private)
+- Go 1.25.6 или выше
+
+## Запуск
+
+### Запуск напрямую
+```bash
+go run ./cmd/GOintroduction
+```
+
+### Сборка и запуск
+```bash
+go build ./cmd/GOintroduction
+./GOintroduction
+```
+
+## Структура кода
+
+- `cmd/GOintroduction/main.go` - точка входа приложения, вызывает `app.Run()`
+- `internal/app/app.go` - основная логика приложения, содержит функцию `Run()`
+
+## Лицензия
+
+Учебный проект для изучения Go.
